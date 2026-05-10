@@ -1,0 +1,48 @@
+{
+  "seeds_requested": 1,
+  "seed_base": 42,
+  "benchmark_splits": {
+    "train": 14,
+    "val": 8,
+    "test": 12
+  },
+  "aggregate": {
+    "baseline_test_f1_mean": 0.6923,
+    "baseline_test_f1_std": 0.0,
+    "final_test_f1_mean": 0.6,
+    "final_test_f1_std": 0.0,
+    "delta_test_f1_mean": -0.0923,
+    "delta_test_f1_std": 0.0
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "baseline_train_f1": 0.7742,
+      "baseline_val_f1": 0.5333,
+      "baseline_test_f1": 0.6923,
+      "baseline_test_precision": 0.6429,
+      "baseline_test_recall": 0.75,
+      "final_test_f1": 0.6,
+      "final_test_precision": 0.75,
+      "final_test_recall": 0.5,
+      "delta_test_f1": -0.0923,
+      "generations": 3,
+      "train_scores": [0.75, 0.7742, 0.7742],
+      "best_genome": {
+        "system_prompt": "(evolved system prompt text)",
+        "pipeline_steps": ["step 1", "step 2"],
+        "tools_enabled": ["ast_analyzer", "pattern_matcher", "security_scanner"],
+        "analysis_focus": ["bug detection", "security vulnerability assessment"],
+        "generation": 0
+      },
+      "stabilization_reason": "Plateau: < 0.03 improvement for 2 rounds",
+      "evaluation_metric": "structured_json_taxonomy"
+    }
+  ],
+  "protocol": {
+    "train_use": "fitness + failure mining",
+    "val_use": "mutation accept/reject only",
+    "test_use": "final reporting only per seed",
+    "metric": "structured_json_taxonomy"
+  }
+}
