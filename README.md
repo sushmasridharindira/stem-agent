@@ -2,7 +2,10 @@
 
 Python project: a minimal agent for the **code quality assurance** task class that runs **germination → differentiation → evaluation → evolution → stabilization**, with train / validation / test splits and a JSON taxonomy score.
 
+**Public repo:** [github.com/sushmasridharindira/stem-agent](https://github.com/sushmasridharindira/stem-agent)
+
 **Write-up:** see `WRITEUP.md` (or plain `WRITEUP.txt`).  
+**Longer build / design notes:** see `implementation_guide.md`.  
 **Example output shape:** see `results.example.json` (your local `results.json` is gitignored and is recreated when you run the experiment).
 
 ---
@@ -18,8 +21,8 @@ Python project: a minimal agent for the **code quality assurance** task class th
 ## Quick start
 
 ```bash
-git clone <YOUR_REPO_URL>.git
-cd stem-agent   # or whatever you named the folder
+git clone https://github.com/sushmasridharindira/stem-agent.git
+cd stem-agent
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
